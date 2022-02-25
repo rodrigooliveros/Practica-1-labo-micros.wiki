@@ -25,6 +25,12 @@ hexadecimal por medio del puerto D.
 ## Esquemático de conexiones de la practica
 ![image](https://user-images.githubusercontent.com/99905630/155586308-5e54836c-ffc5-4c96-aab1-520860ef97bb.png)
 
+## Esquemático de conexiones en físico
+  
+![20220224_125010](https://user-images.githubusercontent.com/99905630/155628934-0259db38-595b-4282-b6b2-26b6977745d1.jpg)
+
+![20220224_125029](https://user-images.githubusercontent.com/99905630/155628948-2ae3c63b-3f37-46e9-9c75-8da6c3b624e1.jpg)
+
 ### Preguntas y resultados
 * ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números? De ser
 así, ¿Cómo lo solucionaste?
