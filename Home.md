@@ -26,7 +26,6 @@ hexadecimal por medio del puerto D.
 ![image](https://user-images.githubusercontent.com/99905630/155586308-5e54836c-ffc5-4c96-aab1-520860ef97bb.png)
 
 ## Esquemático de conexiones en físico
-  
 ![20220224_125010](https://user-images.githubusercontent.com/99905630/155628934-0259db38-595b-4282-b6b2-26b6977745d1.jpg)
 
 ![20220224_125029](https://user-images.githubusercontent.com/99905630/155628948-2ae3c63b-3f37-46e9-9c75-8da6c3b624e1.jpg)
@@ -34,9 +33,11 @@ hexadecimal por medio del puerto D.
 ### Preguntas y resultados
 * ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números? De ser
 así, ¿Cómo lo solucionaste?
+
 No, ya que al ser el puerto D el único que es capaz de dar salida a 8 bits y el puerto B y C pueden recibir máximo 6 bits, se tuvo que utilizar ambos puertos como entrada, lo que facilito la tarea. Ya que si solo hubiéramos ocupado 1 solo puerto de entrada de 8 bits se tendrían que haber hecho mascaras y recorrimientos para obtener los resultados esperados, pero en este caso solo ocupamos mascaras.
 
 * Menciona algún otro problema presentado y la forma de solucionarlo
+
 Las limitaciones en los puertos para obtener datos de 8 bits fueron el reto mayor, pero al combinarlos obtuvimos una solución sencilla a este problema. 
 
 ### Video
