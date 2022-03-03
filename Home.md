@@ -41,4 +41,4 @@ No, ya que al ser el puerto D el único que es capaz de dar salida a 8 bits y el
 Las limitaciones en los puertos para obtener datos de 8 bits fueron el reto mayor, pero al combinarlos obtuvimos una solución sencilla a este problema. 
 
 ### Video
-
+https://www.youtube.com/watch?v=HUusJ2vE8_c 
